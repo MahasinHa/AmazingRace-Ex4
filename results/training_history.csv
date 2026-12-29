@@ -1,0 +1,6 @@
+profile,kp,kd,base_speed,min_corner_speed,track_type,duration_s,laps_completed,progress_laps,mean_cte_px,max_cte_px,off_track_frames,mean_speed_pct,mean_wheel_jitter,score
+Baseline Conservative,0.65,0.15,54.0,32.0,dark_mat,60.0,1,1.74,29.51,78.52,0,48.4,1.65,100.67
+High-Speed No-Braking (Curb Risk),0.55,0.08,92.0,86.0,dark_mat,60.0,3,3.2,33.48,91.27,17,90.4,1.74,-215.79
+Balanced PID v1,0.78,0.2,72.0,36.0,dark_mat,60.0,2,2.42,19.18,67.91,0,63.7,2.47,202.42
+Curvature-Adaptive Optimal,0.96,0.22,84.0,42.0,dark_mat,60.0,2,2.89,17.13,70.1,0,74.5,3.32,242.09
+High-Gain Racing Optimal,1.45,0.04,88.0,52.0,dark_mat,60.0,3,3.09,18.1,60.71,0,78.4,4.63,268.14
