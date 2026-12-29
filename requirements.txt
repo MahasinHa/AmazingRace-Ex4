@@ -1,0 +1,4 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+# Recommended for zero-lag H.264 RTSP decoding on the Tech FPV WiFi Car (falls back to OpenCV if omitted):
+av>=14.0.0
