@@ -30,7 +30,7 @@ The framework follows a clean 4-stage real-time pipeline:
 | ID | Category | Target Metric | Verified Achievement |
 | :--- | :--- | :--- | :--- |
 | **NFR-01** | **Real-Time Latency** | `>= 25 FPS` (`<= 40 ms` per frame) on standard laptop CPU | **`88.7 - 120.7 FPS`** offline (`8.3 - 11.3 ms/frame`); **`25 - 36 FPS`** live PyAV RTSP (`5 - 16 ms` PC lag) |
-| **NFR-02** | **Lap Completion Speed** | `>= 1` full loop in `< 60 seconds` with `0` off-track violations | **`3.13 - 3.23` loops in `60.0s`** (simulator, `0` off-track) & **`4.5` loops in `60.0s`** on physical Classroom Track #1 (`race_20261225_082135`) |
+| **NFR-02** | **Lap Completion Speed** | `>= 1` full loop in `< 60 seconds` with `0` off-track violations | **`3.13 - 3.23` loops in `60.0s`** (simulator, `0` off-track) & **`4.5 - 5.0` loops in `60.0s`** on physical Classroom Track #1 (`race_20261225_082135` & `demo_class_multi_angle_60s.mp4`) |
 | **NFR-03** | **KISS Portability** | Minimal pip packages, no CUDA/Docker/Unity installation required | Only `opencv-python`, `numpy`, and optional `av` (`PyAV` zero-lag RTSP) + zero-install HTML5 web app |
 | **NFR-04** | **Safety & Watchdog** | Cut throttle to `0%` within `< 200 ms` of lost video or zero confidence | 4-frame confidence watchdog + hardware `close()` auto-zero |
 | **NFR-05** | **Modularity & Testability** | Decoupled OOP classes with automated `unittest` suite | **7 automated unit & 60s closed-loop tests passing (`100%`)** |
