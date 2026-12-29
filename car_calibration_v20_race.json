@@ -1,0 +1,9 @@
+{
+  "kp": 1.14,
+  "kd": 0.1,
+  "straight_cruise_byte": 151,
+  "steer_trim_pct": -8,
+  "flip_steering": false,
+  "flip_throttle": false,
+  "updated_at": "2026-12-27 18:46:01"
+}
