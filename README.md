@@ -4,6 +4,13 @@
 **Author:** Mahasin Hamood (`@MahasinHa`)  
 **Live Smartphone & Simulator Web App (GitHub Pages):** https://mahasinha.github.io/AmazingRace-Ex4/ (or open `web/index.html` locally in any phone/laptop browser)
 
+## Live Classroom Multi-Angle Demo (To-Do #10 — 5 Laps in 60s)
+
+[![Watch 60s Multi-Angle Autonomous Demo (Top-Down + Onboard FPV AI + Hands-Free Laptop)](docs/demo_multi_angle_preview.jpg)](results/demo_class_multi_angle_60s.mp4)
+
+> **Watch Full Synchronized 60s Demo (`1280x720`, `30 FPS`, `9.8 MB`):** [results/demo_class_multi_angle_60s.mp4](results/demo_class_multi_angle_60s.mp4)  
+> Synchronized 3-angle proof on Classroom Track `#1`: **Top-Down Track View** (car stays cleanly inside the lane for **5 full laps in 60 seconds**), **Onboard FPV AI Overlay** (`PyAV ~32 FPS`, `5–12 ms` PC lag, yellow middle line + green `Wheel`/`Speed` HUD), and **Hands-Free Laptop Live Control** (zero human-in-the-loop).
+
 ## 1. Problem Statement & Project Scope (To-Do #1)
 
 Given a live First-Person View (FPV) video feed (`848x478` / `640x480` @ `25-30 FPS`) streamed either from the physical **Tech FPV WiFi Car (`WLtoys 6405`, RTSP `rtsp://172.16.11.1/live/ch00_1` + 16-byte UDP `172.16.11.1:23458` + PyAV zero-lag decoding)** or from recorded classroom FPV videos, this project delivers an **end-to-end, zero-human-in-the-loop autonomous racing framework** designed to maximize completed laps in **1 minute (60 seconds)** without leaving the track lane.
@@ -34,7 +41,8 @@ AmazingRace-Ex4/
 ├── docs/
 │   ├── SRS.md                             # Software Requirements Specification (To-Do #2)
 │   ├── Technical_Review_Simulations.md    # Technical review of related FPV simulators (To-Do #3)
-│   └── Training_Testing_and_Results.md    # Training mechanism, testing strategy & conclusions (To-Do #7-#11)
+│   ├── Training_Testing_and_Results.md    # Training mechanism, testing strategy & conclusions (To-Do #7-#11)
+│   └── demo_multi_angle_preview.jpg       # Preview frame of the 60s multi-angle classroom demo
 ├── reference/
 │   └── beginner_car_control.py            # Reference Tech FPV WiFi Car 16-byte UDP protocol
 ├── src/
@@ -49,6 +57,7 @@ AmazingRace-Ex4/
 ├── tests/
 │   └── test_framework.py                  # Automated unit & 60s closed-loop integration tests
 └── results/
+    ├── demo_class_multi_angle_60s.mp4     # Synchronized 3-angle 60s classroom demo (5 laps/min, To-Do #10)
     ├── races/                             # Curated clean physical-car races (original/overlay/csv each)
     │   ├── race_20261225_082135/          # Verified 4.5 laps/min physical Track #1 run
     │   ├── race_20261225_083230/          # V20 anti-zigzag continuous run (92.3s, 70.5% mean speed)
@@ -103,6 +112,7 @@ python -m unittest discover -s tests -p "test_*.py" -v
 
 | Recorded Race Folder (`results/races/`) | Frames | Duration | Effective FPS | Moving | Mean Speed | Steering Flips | Notes |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| **`demo_class_multi_angle_60s.mp4`** | 1,800 | 60.0s | 30.0 | **100%** | Live HUD | N/A | **5 Laps / 60s** — Synchronized Top-Down + Onboard AI + Hands-Free Laptop Demo |
 | **`race_20261225_082135`** | 1,787 | 71.5s | 25.0 | **100%** | 66.0% | 50 | **4.5 Laps / 60s** (verified physical run) |
 | **`race_20261225_083230`** | 2,306 | 92.3s | 25.0 | **100%** | **70.5%** | **25** | V20 Anti-Zigzag continuous run (50% fewer flips) |
 | **`race_20261227_183716`** | 3,373 | 135.0s | 25.0 | 99% | 69.0% | 74 | Extended 2m+ endurance autonomous run |
