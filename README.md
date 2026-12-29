@@ -2,7 +2,7 @@
 
 **Course:** Introduction to Software Engineering (`130158`) — Ariel University  
 **Author:** Mahasin Hamood (`@MahasinHa`)  
-**Live Smartphone & Simulator Web App (GitHub Pages Ready):** Deploy `/web` (or open `web/index.html` in any phone/laptop browser)
+**Live Smartphone & Simulator Web App (GitHub Pages):** https://mahasinha.github.io/AmazingRace-Ex4/ (or open `web/index.html` locally in any phone/laptop browser)
 
 ## 1. Problem Statement & Project Scope (To-Do #1)
 
@@ -26,6 +26,7 @@ Given a live First-Person View (FPV) video feed (`848x478` / `640x480` @ `25-30 
 ```text
 AmazingRace-Ex4/
 ├── README.md                              # Problem definition, scope, quickstart & framework results
+├── index.html                             # GitHub Pages root redirect to web/index.html
 ├── requirements.txt                       # Minimal KISS dependencies (opencv-python, numpy, av)
 ├── main.py                                # Unified CLI (video, sim, train, live Wi-Fi car, web server)
 ├── drive_white_black_track.py             # V20 zero-lag PyAV RTSP + UDP autonomous racing pilot
